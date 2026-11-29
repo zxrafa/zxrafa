@@ -17,6 +17,18 @@
 </div>
 
 <div align="center">
+  <a href="https://github.com/zxrafa/Nxyven">
+    <img src="./assets/project-nxyven.svg" alt="nxyven" width="100%" />
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/zxrafa/Eve">
+    <img src="./assets/project-eve.svg" alt="eve" width="100%" />
+  </a>
+</div>
+
+<div align="center">
   <a href="https://github.com/zxrafa/calibra">
     <img src="./assets/project-calibra.svg" alt="calibra" width="100%" />
   </a>
