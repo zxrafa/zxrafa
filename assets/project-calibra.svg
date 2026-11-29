@@ -1,0 +1,21 @@
+<svg width="840" height="136" viewBox="0 0 840 136" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="838" height="134" rx="14" fill="#0a0a0a" stroke="#1f1f1f" stroke-width="1" />
+
+  <!-- Calibra real logo container (warm cream + real coral/navy eye icon) -->
+  <rect x="28" y="34" width="68" height="68" rx="14" fill="#FFF9EE" stroke="#262626" stroke-width="1" />
+  <g transform="translate(38, 44) scale(0.75)">
+    <rect x="4" y="4" width="56" height="56" rx="18" fill="#FF5E5B" stroke="#221E38" stroke-width="4.5" />
+    <circle cx="32" cy="32" r="16" fill="#FFFFFF" stroke="#221E38" stroke-width="4" />
+    <circle cx="32" cy="32" r="7" fill="#221E38" />
+    <circle cx="35" cy="29" r="2.5" fill="#FFFFFF" />
+  </g>
+
+  <text x="116" y="56" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.5">calibra</text>
+  <rect x="188" y="40" width="76" height="20" rx="6" fill="#FF5E5B" />
+  <text x="226" y="54" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">web game</text>
+
+  <text x="116" y="81" fill="#a3a3a3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">28 desafios rápidos de precisão visual, modo diário e salas com amigos.</text>
+  <text x="116" y="106" fill="#737373" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">html · tailwind · javascript · tone.js</text>
+
+  <text x="804" y="72" text-anchor="end" fill="#737373" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">ver repo ↗</text>
+</svg>
